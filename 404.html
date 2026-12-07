@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found — Hazrolizwan</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .not-found {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 80px;
+    }
+    .nf-code {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(120px, 28vw, 300px);
+      line-height: .7;
+      color: var(--accent);
+      letter-spacing: -.06em;
+    }
+    .nf-title {
+      margin-top: 36px;
+      font-size: clamp(30px, 5vw, 54px);
+      font-weight: 500;
+      letter-spacing: -.05em;
+    }
+    .nf-copy {
+      margin-top: 16px;
+      max-width: 44ch;
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.7;
+    }
+    .nf-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <main class="not-found">
+    <div class="container">
+      <p class="section-kicker"><span>404</span> Wrong turn</p>
+      <div class="nf-code">Oops.</div>
+      <h1 class="nf-title">This page isn't part of the build.</h1>
+      <p class="nf-copy">
+        The link may be out of date, or the page moved. Head back to the portfolio —
+        there's a decent chance you'll find what you were looking for.
+      </p>
+      <div class="nf-actions">
+        <a class="btn btn--primary" href="index.html">Back to home</a>
+        <a class="btn btn--ghost" href="mailto:hazrolizwan8@gmail.com">Report a broken link</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
