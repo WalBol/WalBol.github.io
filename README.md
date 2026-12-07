@@ -4,6 +4,10 @@ A hand-built personal portfolio for **Muhammad Hazrolizwan Bin Hamdan**, designe
 GitHub Pages. No build step, no frameworks, no dependencies — just semantic HTML, CSS and
 a little vanilla JavaScript.
 
+The layout is editorial and type-led, wrapped in a **1970s-inspired retro interface**:
+cream paper, burnt orange, mustard and avocado, chunky outlined cards, hard shadows,
+dot-grid paper texture, a sunburst hero and soft serif display type.
+
 Inspired by the editorial, type-led portfolio examples in Figma's
 [portfolio website examples](https://www.figma.com/resource-library/portfolio-website-examples/)
 guide — oversized typography, generous whitespace, one strong accent colour, and project
@@ -16,7 +20,8 @@ portfolio/
 ├── index.html                  # The whole site (single page)
 ├── 404.html                    # Friendly GitHub Pages 404
 ├── assets/
-│   ├── css/style.css           # All styling + responsive rules
+│   ├── css/style.css           # Layout, components and responsive rules
+│   ├── css/retro.css           # 1970s palette, type and surface theme
 │   ├── js/main.js              # Nav, reveals, counters, modals, copy email
 │   ├── img/og.jpg              # Social share image (1200 × 630)
 │   ├── favicon.svg
@@ -82,7 +87,8 @@ The site has no build step, so this works immediately.
 | --- | --- |
 | Page copy, sections, project cards | `index.html` |
 | Project case-study content (modal) | `projects` object in `assets/js/main.js` |
-| Colours, spacing, type scale | `:root` variables in `assets/css/style.css` |
+| 1970s retro palette, textures and type | `assets/css/retro.css` |
+| Layout, spacing, responsive rules | `assets/css/style.css` |
 | Résumé download | replace `assets/resume/Muhammad-Hazrolizwan-Resume.pdf` |
 | Social share image | replace `assets/img/og.jpg` |
 
