@@ -4,9 +4,10 @@ A hand-built personal portfolio for **Muhammad Hazrolizwan Bin Hamdan**, designe
 GitHub Pages. No build step, no frameworks, no dependencies — just semantic HTML, CSS and
 a little vanilla JavaScript.
 
-The layout is editorial and type-led, wrapped in a **1970s-inspired retro interface**:
-cream paper, burnt orange, mustard and avocado, chunky outlined cards, hard shadows,
-dot-grid paper texture, a sunburst hero and soft serif display type.
+The layout is editorial and type-led, wrapped in a warm **cream, forest-green, lime and
+coral palette**: ivory paper, deep-green ink, lime highlights, coral accents, chunky
+outlined cards, hard shadows, subtle dot-grid texture, a forest-tinted sunburst hero and
+soft serif display type.
 
 Inspired by the editorial, type-led portfolio examples in Figma's
 [portfolio website examples](https://www.figma.com/resource-library/portfolio-website-examples/)
@@ -21,7 +22,7 @@ portfolio/
 ├── 404.html                    # Friendly GitHub Pages 404
 ├── assets/
 │   ├── css/style.css           # Layout, components and responsive rules
-│   ├── css/retro.css           # 1970s palette, type and surface theme
+│   ├── css/theme.css           # Cream, forest, lime & coral palette and surfaces
 │   ├── js/main.js              # Nav, reveals, counters, modals, copy email
 │   ├── img/og.jpg              # Social share image (1200 × 630)
 │   ├── favicon.svg
@@ -87,7 +88,7 @@ The site has no build step, so this works immediately.
 | --- | --- |
 | Page copy, sections, project cards | `index.html` |
 | Project case-study content (modal) | `projects` object in `assets/js/main.js` |
-| 1970s retro palette, textures and type | `assets/css/retro.css` |
+| Cream, forest, lime & coral palette and textures | `assets/css/theme.css` |
 | Layout, spacing, responsive rules | `assets/css/style.css` |
 | Résumé download | replace `assets/resume/Muhammad-Hazrolizwan-Resume.pdf` |
 | Social share image | replace `assets/img/og.jpg` |
